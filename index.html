@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Pokédex Ultra Realista</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="pokedex">
+
+        <!-- Luzes topo e laterais -->
+        <div class="top-lights">
+            <div class="light red"></div>
+            <div class="light yellow"></div>
+            <div class="light green"></div>
+        </div>
+
+        <div class="side-lights">
+            <div class="light-blue"></div>
+            <div class="light-blue"></div>
+        </div>
+
+        <!-- Topo com luz azul -->
+        <div class="top">
+            <div class="blue-light"></div>
+            <h2>POKÉDEX</h2>
+        </div>
+
+        <!-- Tela central -->
+        <div class="screen">
+            <input type="text" id="buscador" placeholder="Digite o Pokémon">
+            <div class="buttons">
+                <button onclick="verPokemon()">🔍</button>
+                <button onclick="pokemonAleatorio()">🎲</button>
+            </div>
+            <div id="pikomons"></div>
+            <div class="nav">
+                <button onclick="pokemonAnterior()">◀</button>
+                <button onclick="pokemonProximo()">▶</button>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="lista-container">
+        <div id="lista-pokemon"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
